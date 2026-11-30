@@ -25,6 +25,8 @@ Item {
     Item {
         id: topSection
 
+        implicitHeight: workspaces.implicitHeight
+
         anchors {
             top: parent.top
             left: parent.left
@@ -34,6 +36,8 @@ Item {
 
         Workspaces {
             id: workspaces
+
+            anchors.horizontalCenter: parent.horizontalCenter
         }
     }
 
