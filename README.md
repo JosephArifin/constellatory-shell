@@ -63,8 +63,11 @@ quickshell -p ./
 quickshell -p ./
 ```
 
+![](input1.png)
+
 Switch to another workspace via hyprland.
 
+![](input2.png)
 **Expected Output**
 
 - A floating rounded vertical bar gets created on each monitor
