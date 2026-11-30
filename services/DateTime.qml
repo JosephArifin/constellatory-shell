@@ -1,7 +1,7 @@
+pragma Singleton
 import QtQuick
 import Quickshell
 import qs.modules.common
-pragma Singleton
 
 Singleton {
     id: root

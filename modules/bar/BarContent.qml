@@ -10,7 +10,8 @@ import qs.services
 Item {
     id: root
 
-    // Background panel
+    // Use Pill as the base container so bar has soft rounded corners
+    // instead of semicircular caps.
     Pill {
         id: barBackground
 
@@ -21,7 +22,6 @@ Item {
         border.color: Appearance.colors.colOutlineVariant
     }
 
-    // Top section
     Item {
         id: topSection
 
@@ -41,7 +41,6 @@ Item {
         }
     }
 
-    // Middle section
     Item {
         id: middleSection
 
@@ -56,7 +55,7 @@ Item {
         }
     }
 
-    // Bottom section
+    // Reserved for future widgets (bluetooth, battery, etc)
     Item {
         id: bottomSection
 

@@ -2,6 +2,8 @@ pragma Singleton
 import QtQuick
 import Quickshell
 
+// Design tokens separated into raw palette values (m3colors) and semantic roles
+// (colors) so theme changes only update the mapping in one place.
 Singleton {
     id: root
 

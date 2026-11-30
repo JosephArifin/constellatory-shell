@@ -15,8 +15,11 @@ Item {
 
         visible: root.vertical
         anchors.centerIn: parent
+        // Negative spacing for smaller gaps which looks better
         spacing: -4
         Repeater {
+            // Split "h:mm AP" into stacked tokens so time fits within the 70px bar width
+            // without shrinking font size; padStart keeps single-digit hours aligned with minutes.
             model: DateTime.time.split(/[: ]/)
 
             Text {

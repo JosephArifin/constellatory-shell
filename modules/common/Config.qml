@@ -2,6 +2,7 @@ pragma Singleton
 import QtQuick
 import Quickshell
 
+// Allows for easy changes to configuration and a centralized config
 Singleton {
     id: root
 
