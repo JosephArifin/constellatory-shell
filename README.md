@@ -88,3 +88,7 @@ Switch to another workspace via hyprland.
 - [ ] Network status widget
 - [ ] Bluetooth status widget
 - [ ] Battery level widget
+
+## Demo
+
+https://youtu.be/ePdfJjjaR5g
